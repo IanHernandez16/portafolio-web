@@ -22,7 +22,7 @@ Sitio y plataforma de clases de una academia de idiomas y STEM, con cuentas para
 
 ## Contacto
 
-[LinkedIn](https://www.linkedin.com/in/ian-alejandro-hernandez-collazos-949097368)
+[LinkedIn](https://www.linkedin.com/in/ian-alejandro-hern%C3%A1ndez-collazos-949097368)
 
 ---
 
