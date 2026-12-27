@@ -16,8 +16,7 @@ Jiingo es una academia de idiomas y STEM. Necesitaba presentar sus clases y tene
 - Plataforma de clases con Tutor LMS: registro de estudiantes y cuentas de profesores.
 - Contacto directo por WhatsApp desde todo el sitio.
 - Aviso de cookies con opción de aceptar, rechazar o configurar, y páginas legales.
-- Conexión segura (HTTPS) y bloqueo temporal tras varios intentos fallidos de ingreso.
 
 ## Tecnologías
 
-WordPress · Tutor LMS · SiteGround
+WordPress · Tutor LMS
