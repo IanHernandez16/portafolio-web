@@ -17,6 +17,19 @@ Jiingo es una academia de idiomas y STEM. Necesitaba presentar sus clases y tene
 - Contacto directo por WhatsApp desde todo el sitio.
 - Aviso de cookies con opción de aceptar, rechazar o configurar, y páginas legales.
 
+## Capturas
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="catalogo.jpg" alt="Catálogo de servicios en español y modo claro"><br><sub>Catálogo de servicios</sub></td>
+<td width="50%" valign="top"><img src="ingles-modo-oscuro.jpg" alt="Inicio en inglés y modo oscuro"><br><sub>Inicio en inglés y modo oscuro</sub></td>
+</tr>
+</table>
+
 ## Tecnologías
 
 WordPress · Tutor LMS
+
+---
+
+[← Volver al portafolio](../README.md)

@@ -17,6 +17,15 @@ Trazo importa y exporta maquinaria, equipos y repuestos. Necesitaba un sitio que
 - SEO técnico: sitemap, URLs canónicas, `hreflang` para los dos idiomas, datos estructurados e imagen para compartir.
 - Publicación en Cloudflare con dominio propio.
 
+## Capturas
+
+<table>
+<tr>
+<td width="74%" valign="top"><img src="formulario.jpg" alt="Página de contacto con el formulario de cotización"><br><sub>Formulario de cotización</sub></td>
+<td width="26%" valign="top"><img src="celular.jpg" alt="Portada en celular"><br><sub>Portada en celular</sub></td>
+</tr>
+</table>
+
 ## Tecnologías
 
 HTML, CSS y JavaScript sin frameworks · Google Apps Script · Google Sheets · Cloudflare
@@ -24,3 +33,7 @@ HTML, CSS y JavaScript sin frameworks · Google Apps Script · Google Sheets · 
 ## Código
 
 El código es de Trazo, por eso no está en este repositorio.
+
+---
+
+[← Volver al portafolio](../README.md)
